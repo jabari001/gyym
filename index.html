@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BUILT NOT BOUGHT — Training Facility</title>
+
+  <!-- Fonts (swap later if needed) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <h1>BUILT.<br>NOT BOUGHT.</h1>
+      <p>Discipline over motivation.</p>
+    </div>
+  </section>
+
+  <!-- not for losers -->
+  <section class="rejection">
+    <p>This is not a comfort zone.</p>
+    <p>This is not a social club.</p>
+    <p>This is not a New Year gym.</p>
+
+    <p class="warning">
+      If that bothers you,<br>
+      this place isn’t for you.
+    </p>
+  </section>
+
+  <!-- Displined -->
+  <section class="code">
+    <div class="rule">01. Show up tired.</div>
+    <div class="rule">02. Leave stronger.</div>
+    <div class="rule">03. No excuses explained.</div>
+    <div class="rule">04. Progress is earned.</div>
+  </section>
+
+  <!-- Vibes -->
+  <section class="vibe">
+    <span>6AM</span>
+    <span>7 DAYS</span>
+    <span class="color">NO SHORTCUTS</span>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="cta">
+    <h2>Ready to work?</h2>
+    <a href="#" class="cta-btn">Start Training</a>
+    <small>No free trials. No shortcuts.</small>
+  </section>
+
+  <!--javascript-->
+ <script>
+  const elements = document.querySelectorAll(
+    '.hero h1, .hero p, .rejection p, .rule, .vibe span, .cta h2'
+  );
+
+  const revealOnScroll = () => {
+    const triggerPoint = window.innerHeight * 0.85;
+
+    elements.forEach(el => {
+      const top = el.getBoundingClientRect().top;
+      if (top < triggerPoint) {
+        el.classList.add('reveal');
+      }
+    });
+  };
+
+  window.addEventListener('scroll', revealOnScroll);
+  window.addEventListener('load', revealOnScroll);
+</script>
+
+</body>
+</html>
